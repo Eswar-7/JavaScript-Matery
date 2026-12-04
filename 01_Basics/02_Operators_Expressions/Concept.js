@@ -1,4 +1,4 @@
-/*
+
 ========================================================
        JAVASCRIPT OPERATORS AND EXPRESSIONS
 ========================================================
@@ -21,14 +21,13 @@ CONTENTS:
 14. Operator Precedence
 15. Associativity
 ========================================================
-*/
 
 
 // ======================================================
 // 1. INTRODUCTION TO OPERATORS
 // ======================================================
 
-/*
+
 Definition:
 
 An operator is a symbol or keyword that performs an
@@ -41,7 +40,7 @@ An expression is a combination of values, variables,
 operators, and function calls that produces a value.
 
 Example:
-*/
+
 
 let a = 10;
 let b = 20;
@@ -50,7 +49,7 @@ let result = a + b;
 
 console.log(result); // 30
 
-/*
+
 Here:
 +       = Operator
 a, b    = Operands
@@ -198,7 +197,7 @@ x **= 3; // x = x ** 3
 console.log(x); // 8
 
 
-/*
+
 Additional assignment operators:
 
 &=    Bitwise AND assignment
@@ -210,14 +209,13 @@ Additional assignment operators:
 &&=   Logical AND assignment
 ||=   Logical OR assignment
 ??=   Nullish coalescing assignment
-*/
 
 
 // ======================================================
 // 4. COMPARISON OPERATORS
 // ======================================================
 
-/*
+
 Definition:
 
 Comparison operators compare two values and return
@@ -257,7 +255,7 @@ Comparison operators are commonly used in:
 // 5. EQUALITY OPERATORS
 // ======================================================
 
-/*
+
 Definition:
 
 Equality operators check whether two values are equal
@@ -287,12 +285,12 @@ console.log(10 === "10"); // false
 console.log(10 != "10");  // false
 console.log(10 !== "10"); // true
 
-/*
+
 Best practice:
 
 Prefer === and !== in normal JavaScript code because
 they avoid unexpected type coercion.
-*/
+
 
 
 // ======================================================
@@ -805,7 +803,6 @@ are also right-associative.
 
 Use parentheses when an expression is difficult
 to understand.
-*/
 
 
 // ======================================================
